@@ -1,5 +1,5 @@
 Welcome to the dina-dopt wiki!
-* [Background and Overview](tbd)
-* [Functionality and MVP](tbd)
-* [Technologies and Technical Challenges](tbd)
-* [Group Members and Work Breakdown](tbd)
+* [Background and Overview](https://github.com/vh71886/dina-dopt/wiki/Background-and-Overview)
+* [Functionality and MVP](https://github.com/vh71886/dina-dopt/wiki/Functionality-and-MVP)
+* [Technologies and Technical Challenges](https://github.com/vh71886/dina-dopt/wiki/Technologies-and-Technical-Challenges)
+* [Group Members and Work Breakdown](https://github.com/vh71886/dina-dopt/wiki/Group-Members-and-Work-Breakdown)
