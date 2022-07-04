@@ -6,5 +6,12 @@ MVPs:
 - User comments or reviews - create and show
 
 Models and Schemas:
-* TBD
- - Info here
+* User
+  - Name
+  - Email
+* Animals
+  - Name
+  - Type
+* Carts
+  - User ID
+  - Animal IDs
