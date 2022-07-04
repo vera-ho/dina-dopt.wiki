@@ -8,29 +8,28 @@
 
 
 ## Monday July 4
-Everyone: User authentication
+* Everyone: User authentication - frontend and backend
 
 ## Tuesday July 5
-Mike: Animal index and show - backend
-Kevin: Comments/reviews create and show - backend
-Vera: Splash - frontend
-Alan: Sign up & login modal - frontend
-
+* Mike: Animal index and show - backend
+* Kevin: Comments create and show - backend
+* Vera: Splash and asset collection - frontend
+* Alan: Sign up & login modal - frontend
 
 ## Wednesday July 6
-Mike: Cart create read - backend
-Kevin: Cart update destroy - backend
-Vera: Animal detail - frontend
-Alan: Animal index - frontend
+* Mike: Cart CRUD - backend
+* Kevin: Animal filtering - backend
+* Vera: Animal detail - frontend
+* Alan: Animal index - frontend
 
 ## Thursday July 7
-Vera: 
-Mike: 
-Alan: 
-Kevin:
+* Mike: Cart CRUD - backend
+* Kevin: Animal filtering - backend
+* Vera: Add comments to animal details - frontend
+* Alan: Cart - frontend
 
 ## Friday July 8
-Vera: 
-Mike: 
-Alan: 
-Kevin:
+* Mike: 
+* Kevin: 
+* Vera: 
+* Alan: 
