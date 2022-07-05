@@ -9,6 +9,7 @@ Models and Schemas:
 * User
   - Name
   - Email
+  - Cart: CartID
 * Animals
   - Name
   - Type
