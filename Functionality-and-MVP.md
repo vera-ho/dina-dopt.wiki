@@ -1,8 +1,8 @@
 MVPs:
 - User authentication 
-- Animal index page 
+- Pet index page 
 - Filter animals by trait 
-- Animal adoption cart - full CRUD 
+- Pet adoption cart - full CRUD 
 - User comments or reviews - create and show
 
 Models and Schemas:
@@ -10,10 +10,11 @@ Models and Schemas:
   - Name
   - Email
   - Cart: CartID
-* Animals
+* Pets
   - Name
   - Type
+  - Description
   - Price
 * Carts
   - User ID
-  - Array of animal ids
+  - Array of pet ids
