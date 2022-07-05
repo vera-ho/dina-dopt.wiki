@@ -29,7 +29,7 @@
 * Alan: Cart - frontend
 
 ## Friday July 8
-* Mike: 
-* Kevin: 
-* Vera: 
-* Alan: 
+* Mike: Bug fixing
+* Kevin: Bug fixing 
+* Vera: Bug fixing
+* Alan: Bug fixing
