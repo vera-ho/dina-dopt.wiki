@@ -12,7 +12,7 @@
 
 ## Tuesday July 5
 * Mike: Animal index, show, create - backend
-* Kevin: Comments create and show - backend
+* Kevin: Review create and show - backend
 * Vera: Splash and asset collection - frontend
 * Alan: Sign up & login modal - frontend
 
