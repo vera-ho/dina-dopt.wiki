@@ -11,7 +11,7 @@
 * Everyone: User authentication - frontend and backend
 
 ## Tuesday July 5
-* Mike: Animal index and show - backend
+* Mike: Animal index, show, create - backend
 * Kevin: Comments create and show - backend
 * Vera: Splash and asset collection - frontend
 * Alan: Sign up & login modal - frontend
