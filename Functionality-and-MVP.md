@@ -12,6 +12,7 @@ Models and Schemas:
 * Animals
   - Name
   - Type
+  - Price
 * Carts
   - User ID
-  - Animal IDs
+  - Array of animal ids
