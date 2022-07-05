@@ -4,7 +4,7 @@
 | Vera H. | Team Lead    | Frontend and flex |
 | Mike C.  | Backend Lead | Backend           |
 | Alan N.  |              | Frontend and flex |
-| Kevin N. |              | Backend           |
+| Kevin N. |              | Backend  and flex |
 
 
 ## Monday July 4
