@@ -13,19 +13,19 @@
 ## Tuesday July 5
 * Mike: Pets index, show, create - backend
 * Kevin: Review create and show - backend
-* Vera: Splash and asset collection - frontend
-* Alan: Sign up & login modal - frontend
+* Vera: Asset collection, pet index page - frontend
+* Alan: Sign up & login modal, splash page - frontend
 
 ## Wednesday July 6
 * Mike: Cart CRUD - backend
 * Kevin: Pets filtering - backend
-* Vera: Pets detail - frontend
-* Alan: Pets index - frontend
+* Vera: Pets detail page - frontend
+* Alan: Pets index page - frontend
 
 ## Thursday July 7
 * Mike: Cart CRUD - backend
-* Kevin: Pet filtering - backend
-* Vera: Add comments to pet details - frontend
+* Kevin: Pet filtering, pet reviews - backend and frontend
+* Vera: Pet reviews and details, about page - frontend
 * Alan: Cart - frontend
 
 ## Friday July 8
