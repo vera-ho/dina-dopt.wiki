@@ -2,7 +2,7 @@
 |Member|Leadership|Roles|
 |-------|--------------|-------------------|
 | Vera H. | Team Lead    | Frontend and flex |
-| Mike C.  | Backend Lead | Backend           |
+| Mike C.  | Backend Lead | Backend and flex |
 | Alan N.  |              | Frontend and flex |
 | Kevin N. |              | Backend  and flex |
 
