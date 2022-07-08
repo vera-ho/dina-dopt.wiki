@@ -3,7 +3,7 @@
 |-------|--------------|-------------------|
 | Vera H. | Team Lead    | Frontend and flex |
 | Mike C.  | Backend Lead | Backend           |
-| Alan N.  |              | Frontend          |
+| Alan N.  |              | Frontend and flex |
 | Kevin N. |              | Backend  and flex |
 
 
