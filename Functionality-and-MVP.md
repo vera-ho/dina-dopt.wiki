@@ -1,9 +1,9 @@
 MVPs:
-- User authentication 
-- Pet index page 
-- Filter animals by trait 
-- Pet adoption cart - full CRUD 
-- User comments or reviews - create and show
+- User authentication with demo login
+- Pet index and show page
+- Filter animals on pet index page
+- Pet adoption cart (full CRUD)
+- Reviews for each pet (create and show)
 
 Models and Schemas:
 ### User
