@@ -1,11 +1,11 @@
-MVPs:
+## MVPs:
 - User authentication with demo login
 - Pet index and show page
 - Filter animals on pet index page
 - Pet adoption cart (full CRUD)
 - Reviews for each pet (create and show)
 
-Models and Schemas:
+## Models and Schemas:
 ### User
 |          | type   | required
 |----------|--------|----------|
