@@ -33,7 +33,7 @@
 ### Cart
 |          | type     | required |
 |----------|----------|----------|
-| userId   | ObjectId | false    |
-| petIds   | Array    | true     |
+| userId   | ObjectId | true     |
+| petIds   | Array    | false    |
 | subtotal | number   | true     |
 
