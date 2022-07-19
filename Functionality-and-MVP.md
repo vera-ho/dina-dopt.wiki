@@ -31,5 +31,9 @@
 | total    | number   | true     |
 
 ### Cart
-  - User ID
-  - Array of pet ids
+|          | type     | required |
+|----------|----------|----------|
+| userId   | ObjectId | false    |
+| petIds   | Array    | true     |
+| subtotal | number   | true     |
+
